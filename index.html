@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lista de Participantes - CBS</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="path/to/font-awesome/css/font-awesome.min.css"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Curso CBS</h1>
+        <p class="subtitle">Lista de Participantes</p>
+      </header>
+
+      <main>
+        <div class="search-section">
+          <div class="search-container">
+            <input
+              type="text"
+              id="searchInput"
+              class="search-input"
+              placeholder="🔍 Buscar participante por nome..."
+              oninput="buscarParticipante()"
+            />
+            <button
+              class="search-clear-btn"
+              onclick="limparBusca()"
+              title="Limpar busca"
+            >
+              ✖️
+            </button>
+          </div>
+        </div>
+
+        <div class="action-section">
+          <button class="btn-primary" onclick="listarParagrafos()">
+            <span class="btn-icon">👥</span>
+            Mostrar Participantes
+          </button>
+          <button class="btn-secondary" onclick="limparLista()">
+            <span class="btn-icon">🗑️</span>
+            Limpar Lista
+          </button>
+        </div>
+
+        <div id="retorno" class="results-container"></div>
+      </main>
+
+      <footer>
+        <p>&copy; 2025 Curso CBS - Sistema de Participantes</p>
+      </footer>
+    </div>
+    <script src="./script.js"></script>
+  </body>
+</html>
